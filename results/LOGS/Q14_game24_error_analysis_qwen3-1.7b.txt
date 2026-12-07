@@ -1,0 +1,144 @@
+Q14 - Game of 24 error analysis (qwen3-1.7b); labels computed post-hoc with a brute-force solver.
+
+ToT b=5 evaluator errors over all evaluated states: {'solvable state rated impossible (3/3)': 953, 'dead-end state rated sure (>=1/3)': 176}
+
+ToT b=1 evaluator errors over all evaluated states: {'solvable state rated impossible (3/3)': 311, 'dead-end state rated sure (>=1/3)': 39}
+
+ToT b=3 evaluator errors over all evaluated states: {'solvable state rated impossible (3/3)': 614, 'dead-end state rated sure (>=1/3)': 99}
+
+
+==== IO: 90 failures ====
+    81  arithmetic error in final expression (value != 24)
+     9  invalid answer: reuses or invents a number
+  failure position (step 1/2/3; 4 = final step; None = no step structure): None: 90
+  examples:
+   - [4 5 6 10] arithmetic error in final expression (value != 24) (step None)
+     Answer: (6 × 4) + (10 - 5) = 24
+   - [1 2 4 7] invalid answer: reuses or invents a number (step None)
+     Answer: (7 - 4) * (4 - 1) = 24
+   - [2 5 8 11] arithmetic error in final expression (value != 24) (step None)
+     Answer: (11 - 5) * (8 - 2) = 24
+   - [3 4 4 13] arithmetic error in final expression (value != 24) (step None)
+     Answer: (13 - 4) * (4 - 3) = 24
+
+==== CoT (sample 0): 98 failures ====
+    68  valid but dead-end step 1 (no solution from there)
+    22  valid but dead-end step 2 (no solution from there)
+     4  invalid step: wrong 'left' numbers
+     2  valid but dead-end step 3 (no solution from there)
+     2  invalid answer: reuses or invents a number
+  failure position (step 1/2/3; 4 = final step; None = no step structure): 1: 70, 2: 24, 3: 2, None: 2
+  examples:
+   - [4 5 6 10] valid but dead-end step 1 (no solution from there) (step 1)
+     4 + 5 = 9 (left: 9 6 10)  
+     9 + 10 = 19 (left: 6 19)  
+     6 * 19 = 114 (left: 114)  
+     Answer: (4 + 5) + 10 * 6 = 114
+   - [1 2 4 7] valid but dead-end step 1 (no solution from there) (step 1)
+     1 + 2 = 3 (left: 3 4 7)
+     3 * 4 = 12 (left: 12 7)
+     12 + 7 = 19 (left: 19)
+     
+     Answer: (1 + 2) * 4 + 7 = 24
+   - [2 5 8 11] valid but dead-end step 1 (no solution from there) (step 1)
+     2 + 5 = 7 (left: 7 8 11)  
+     8 + 11 = 19 (left: 7 19)  
+     7 + 19 = 26 (left: 26)  
+     Answer: (2 + 5) + (8 + 11) = 26
+   - [3 4 4 13] valid but dead-end step 3 (no solution from there) (step 3)
+     3 + 4 = 7 (left: 4 7 13)  
+     7 + 13 = 20 (left: 4 20)  
+     4 * 20 = 80 (left: 80)  
+     Answer: (3 + 4) + 13 * 4 = 80
+
+==== CoT-SC (k=20, majority): 97 failures ====
+    67  valid but dead-end step 1 (no solution from there)
+    22  valid but dead-end step 2 (no solution from there)
+     4  invalid step: wrong 'left' numbers
+     2  valid but dead-end step 3 (no solution from there)
+     2  invalid answer: reuses or invents a number
+  failure position (step 1/2/3; 4 = final step; None = no step structure): 1: 70, 2: 23, 3: 2, None: 2
+  examples:
+   - [4 5 6 10] valid but dead-end step 1 (no solution from there) | voted: 4 + 5 + 6 + 10 (step 1)
+     4 + 5 = 9 (left: 9 6 10)  
+     9 + 6 = 15 (left: 15 10)  
+     15 + 10 = 24 (left: 24)  
+     Answer: (4 + 5) + 6 + 10 = 24
+   - [1 2 4 7] valid but dead-end step 1 (no solution from there) | voted: 4 * (1 + 2) + 7 (step 1)
+     1 + 2 = 3 (left: 3 4 7)  
+     4 * 3 = 12 (left: 12 7)  
+     12 + 7 = 19 (left: 19)  
+     Answer: (4 * (1 + 2)) + 7 = 24
+   - [2 5 8 11] valid but dead-end step 1 (no solution from there) | voted: 2 + 5 + (7 + 8) + 11 (step 1)
+     2 + 5 = 7 (left: 7 8 11)  
+     7 + 8 = 15 (left: 15 11)  
+     15 + 11 = 26 (left: 26)  
+     Answer: (2 + 5) + (7 + 8) + 11 = 26
+   - [3 4 4 13] valid but dead-end step 3 (no solution from there) | voted: 3 + 4 + 13 * 4 (step 3)
+     3 + 4 = 7 (left: 4 7 13)  
+     7 + 13 = 20 (left: 4 20)  
+     4 * 20 = 80 (left: 80)  
+     Answer: (3 + 4) + 13 * 4 = 80
+
+==== ToT b=5: 95 failures ====
+    53  final step: model wrote a wrong final expression from a solvable path
+    12  evaluator error: solvable state(s) at step 1 ranked below top-b
+    12  evaluator error: solvable state(s) at step 2 ranked below top-b
+     8  generator: only dead-end/invalid proposals at step 1
+     6  evaluator error: solvable state(s) at step 3 ranked below top-b
+     3  evaluator error at final step: correct candidate ranked below a wrong one
+     1  generator: only dead-end/invalid proposals at step 2 (1 with arithmetic/number errors)
+  failure position (step 1/2/3; 4 = final step; None = no step structure): 1: 20, 2: 13, 3: 6, 4: 56
+  examples:
+   - [4 5 6 10] final step: model wrote a wrong final expression from a solvable path (step 4)
+     top answer: (5 * 4) - 10 + 10 | kept states: d1:4 + 5 = 9 (left: 5 6 9) v=60.0; d1:5 - 4 = 1 (left: 1 5 6) v=60.0; d1:6 / 5 = 1.2 (left: 1 6 10) v=0.003; d1:10 - 6 = 4 (left: 4 5 4) v=0.003; d1:5 * 4 = 20 (left: 4 10 20) v=0.003; d2:5 + 6 = 11 (left: 6 9 11) v=0.003
+   - [1 2 4 7] evaluator error: solvable state(s) at step 3 ranked below top-b (step 3)
+     top answer: (1 + 2) * 4 + 7 | kept states: d1:1 + 2 = 3 (left: 3 4 7) v=0.003; d1:2 - 1 = 1 (left: 1 4 7) v=0.003; d1:4 * 2 = 8 (left: 1 7 8) v=0.003; d1:7 - 4 = 3 (left: 1 3 7) v=0.003; d1:1 * 4 = 4 (left: 2 7 4) v=0.003; d2:3 + 4 = 7 (left: 7 7) v=0.003
+   - [2 5 8 11] evaluator error: solvable state(s) at step 1 ranked below top-b (step 1)
+     top answer: (2 + 5) + 8 + 11 | kept states: d1:2 + 5 = 7 (left: 7 8 11) v=0.003; d1:5 - 2 = 3 (left: 2 3 8) v=0.003; d1:8 - 5 = 3 (left: 2 3 8) v=0.003; d1:11 - 8 = 3 (left: 2 5 3) v=0.003; d1:8 / 5 = 1.6 (left: 2 1.6 11) v=0.003; d2:7 + 8 = 15 (left: 11 15) v=0.003
+   - [3 4 4 13] final step: model wrote a wrong final expression from a solvable path (step 4)
+     top answer: (13 - 4) + (3 + 9) | kept states: d1:3 + 4 = 7 (left: 4 7 13) v=60.0; d1:4 - 3 = 1 (left: 1 4 13) v=0.003; d1:13 - 4 = 9 (left: 3 4 9) v=60.0; d1:13 - 4 = 9 (left: 3 9 12) v=60.0; d1:4 * 13 = 52 (left: 52 4 12) v=60.0; d2:4 + 7 = 11 (left: 7 11 13) v=0.003
+
+==== ToT b=1: 99 failures ====
+    43  evaluator error: solvable state(s) at step 1 ranked below top-b
+    16  evaluator error: solvable state(s) at step 2 ranked below top-b
+    15  final step: model wrote a wrong final expression from a solvable path
+    11  generator: only dead-end/invalid proposals at step 1
+     3  generator: only dead-end/invalid proposals at step 2
+     3  generator: only dead-end/invalid proposals at step 2 (1 with arithmetic/number errors)
+     2  generator: only dead-end/invalid proposals at step 3 (1 with arithmetic/number errors)
+     2  generator: only dead-end/invalid proposals at step 2 (2 with arithmetic/number errors)
+     2  evaluator error: solvable state(s) at step 3 ranked below top-b
+     1  generator: only dead-end/invalid proposals at step 1 (1 with arithmetic/number errors)
+     1  generator: only dead-end/invalid proposals at step 3
+  failure position (step 1/2/3; 4 = final step; None = no step structure): 1: 55, 2: 24, 3: 5, 4: 15
+  examples:
+   - [4 5 6 10] evaluator error: solvable state(s) at step 2 ranked below top-b (step 2)
+     top answer: (4 + 5) + (5 + 6) + (6 + 9) | kept states: d1:4 + 5 = 9 (left: 5 6 9) v=60.0; d2:5 + 6 = 11 (left: 6 9 11) v=0.003; d3:6 + 9 = 15 (left: 11 15) v=0.003
+   - [1 2 4 7] evaluator error: solvable state(s) at step 1 ranked below top-b (step 1)
+     top answer: (1 + 2) + (3 + 4) + 7 | kept states: d1:1 + 2 = 3 (left: 3 4 7) v=0.003; d2:3 + 4 = 7 (left: 7 7) v=0.003; d3:7 + 7 = 14 (left: 14) v=0.003
+   - [2 5 8 11] evaluator error: solvable state(s) at step 1 ranked below top-b (step 1)
+     top answer: (11 - 2) + (5 + 8) + 9 | kept states: d1:11 - 2 = 9 (left: 5 8 9) v=1.002; d2:5 + 8 = 13 (left: 8 9 13) v=0.003; d3:8 + 9 = 17 (left: 9 13 17) v=0.003
+   - [3 4 4 13] generator: only dead-end/invalid proposals at step 2 (step 2)
+     top answer: (3 + 4) * (13 - (7 + 7)) / 7 | kept states: d1:3 + 4 = 7 (left: 4 7 13) v=60.0; d2:13 - 6 = 7 (left: 7 7 28) v=20.002; d3:28 / 7 = 4 (left: 4 28) v=60.0
+
+==== ToT b=3: 98 failures ====
+    41  final step: model wrote a wrong final expression from a solvable path
+    22  evaluator error: solvable state(s) at step 1 ranked below top-b
+    13  evaluator error: solvable state(s) at step 2 ranked below top-b
+     8  generator: only dead-end/invalid proposals at step 1
+     5  evaluator error at final step: correct candidate ranked below a wrong one
+     4  evaluator error: solvable state(s) at step 3 ranked below top-b
+     2  generator: only dead-end/invalid proposals at step 1 (1 with arithmetic/number errors)
+     2  generator: only dead-end/invalid proposals at step 2 (1 with arithmetic/number errors)
+     1  generator: only dead-end/invalid proposals at step 3
+  failure position (step 1/2/3; 4 = final step; None = no step structure): 1: 32, 2: 15, 3: 5, 4: 46
+  examples:
+   - [4 5 6 10] generator: only dead-end/invalid proposals at step 3 (step 3)
+     top answer: (6 * 5) / 3 + 10 | kept states: d1:4 + 5 = 9 (left: 5 6 9) v=60.0; d1:5 - 4 = 1 (left: 1 5 6) v=60.0; d1:6 * 5 = 30 (left: 4 10 30) v=0.003; d2:5 + 6 = 11 (left: 6 9 11) v=0.003; d2:6 - 5 = 1 (left: 1 6 9) v=0.003; d2:30 / 3 = 10 (left: 4 10 10) v=60.0
+   - [1 2 4 7] evaluator error: solvable state(s) at step 2 ranked below top-b (step 2)
+     top answer: (3 * 4) * (4 + 7) | kept states: d1:1 + 2 = 3 (left: 3 4 7) v=0.003; d1:2 - 1 = 1 (left: 1 4 7) v=0.003; d1:4 * 2 = 8 (left: 1 7 8) v=0.003; d2:3 + 4 = 7 (left: 7 7) v=0.003; d2:4 - 3 = 1 (left: 1 7) v=0.003; d2:3 * 4 = 12 (left: 4 7 12) v=60.0
+   - [2 5 8 11] evaluator error: solvable state(s) at step 1 ranked below top-b (step 1)
+     top answer: (2 + 5) + 8 * 11 | kept states: d1:2 + 5 = 7 (left: 7 8 11) v=0.003; d1:5 - 2 = 3 (left: 2 3 8) v=0.003; d1:8 - 5 = 3 (left: 2 3 8) v=0.003; d2:7 + 8 = 15 (left: 11 15) v=0.003; d2:3 - 2 = 1 (left: 1 3 8) v=20.002; d2:3 - 2 = 1 (left: 1 3 8) v=20.002
+   - [3 4 4 13] evaluator error: solvable state(s) at step 2 ranked below top-b (step 2)
+     top answer: (3 + 4) + (4 + 7) + 13 | kept states: d1:3 + 4 = 7 (left: 4 7 13) v=60.0; d1:13 - 4 = 9 (left: 3 4 9) v=60.0; d1:13 - 4 = 9 (left: 3 9 4) v=60.0; d2:4 + 7 = 11 (left: 7 11 13) v=0.003; d2:7 - 4 = 3 (left: 3 7 13) v=0.003; d2:13 - 7 = 6 (left: 4 6 13) v=0.003

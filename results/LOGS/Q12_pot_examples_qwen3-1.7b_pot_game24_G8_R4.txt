@@ -1,0 +1,102 @@
+Q12 - PoT examples (qwen3-1.7b, pot_game24_G8_R4): committed answer BEFORE vs AFTER the test-time updates (same sampling seed for both). 7/20 instances changed.
+
+================================================================================
+instance g24_902  rounds=4  solved_any=False
+BEFORE (reward 0.33, gold {'correct': 0.0}):
+2 + 5 = 7 (left: 7 8 11)  
+7 + 8 = 15 (left: 15 11)  
+15 + 11 = 26 (left: 26)  
+Answer: (2 + 5) + (7 + 8) + 11 = 26
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+2 + 5 = 7 (left: 7 8 11)  
+8 + 11 = 19 (left: 7 19)  
+7 + 19 = 26 (left: 26)  
+Answer: (2 + 5) + (8 + 11) = 26
+  round 1: rewards=[0.33, 0.33, 0.33, 0.33, 0.67, 0.33, 0.33, 0.67] updated=True losses=[-0.0, 3.5126, 0.3708]
+  round 2: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+================================================================================
+instance g24_908  rounds=4  solved_any=False
+BEFORE (reward 0.33, gold {'correct': 0.0}):
+1 + 3 = 4 (left: 5 9 4)
+5 - 4 = 1 (left: 1 9 1)
+9 - 1 = 8 (left: 8)
+
+Answer: (1 + 3) + (5 - 4) = 8
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+1 + 3 = 4 (left: 5 9 4)  
+4 + 5 = 9 (left: 9 9)  
+9 * 9 = 81 (left: 81)  
+Answer: (1 + 3) + 5 * 9 = 81
+  round 1: rewards=[0.33, 0.33, 0.67, 0.33, 0.33, 0.33, 0.33, 0.67] updated=True losses=[-0.0, 0.0096, 0.0224]
+  round 2: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+================================================================================
+instance g24_918  rounds=4  solved_any=False
+BEFORE (reward 0.33, gold {'correct': 0.0}):
+2 + 2 = 4 (left: 4 7 12)  
+4 * 3 = 12 (left: 12 12)  
+12 + 12 = 24 (left: 24)  
+Answer: (2 + 2) * (12 / 12) = 24
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+2 + 2 = 4 (left: 4 7 12)  
+4 * 12 = 48 (left: 7 48)  
+7 - 48 = -41 (left: -41)  
+Answer: (2 + 2) * 12 - 7 = 24
+  round 1: rewards=[0.33, 0.33, 0.33, 0.33, 0.67, 0.33, 0.33, 0.33] updated=True losses=[-0.0, -0.0066, 0.0133]
+  round 2: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+================================================================================
+instance g24_901  rounds=4  solved_any=False
+BEFORE (reward 0.67, gold {'correct': 0.0}):
+1 + 2 = 3 (left: 3 4 7)  
+3 * 4 = 12 (left: 12 7)  
+12 + 7 = 19 (left: 19)  
+Answer: (1 + 2) * 4 + 7 = 24
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+1 + 2 = 3 (left: 3 4 7)
+3 * 4 = 12 (left: 12 7)
+12 + 7 = 19 (left: 19)
+
+Answer: (1 + 2) * 4 + 7 = 24
+  round 1: rewards=[0.67, 0.33, 0.67, 0.67, 0.67, 0.67, 0.33, 0.67] updated=True losses=[0.0, 0.0416, 0.0225]
+  round 2: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+================================================================================
+instance g24_906  rounds=4  solved_any=False
+BEFORE (reward 0.67, gold {'correct': 0.0}):
+1 + 8 = 9 (left: 9 10 11)  
+10 + 11 = 21 (left: 9 21)  
+9 * 21 = 189 (left: 189)  
+Answer: (1 + 8) * (10 + 11) = 189
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+1 + 8 = 9 (left: 9 10 11)  
+9 + 10 = 19 (left: 19 11)  
+19 + 11 = 30 (left: 30)  
+Answer: (1 + 8) + 10 + 11 = 24
+  round 1: rewards=[0.67, 0.67, 0.33, 0.67, 0.67, 0.67, 0.67, 0.67] updated=True losses=[-0.0, 0.1711, 0.2544]
+  round 2: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+================================================================================
+instance g24_909  rounds=4  solved_any=False
+BEFORE (reward 0.67, gold {'correct': 0.0}):
+3 + 3 = 6 (left: 6 7 12)
+6 + 12 = 18 (left: 7 18)
+18 + 7 = 25 (left: 25)
+
+Answer: (3 + 3) + 12 + 7 = 25
+AFTER  (reward 0.67, gold {'correct': 0.0}):
+3 + 3 = 6 (left: 6 7 12)
+6 * 7 = 42 (left: 42 12)
+42 - 12 = 30 (left: 30)
+
+Answer: (3 + 3) * 7 - 12 = 24
+  round 1: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 2: rewards=[0.33, 0.67, 0.67, 0.67, 0.67, 0.67, 0.33, 0.67] updated=True losses=[0.0, 2.4418, 0.2469]
+  round 3: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]
+  round 4: rewards=[0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] updated=False losses=[]

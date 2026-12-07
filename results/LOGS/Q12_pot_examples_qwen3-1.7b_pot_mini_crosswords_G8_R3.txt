@@ -1,0 +1,225 @@
+Q12 - PoT examples (qwen3-1.7b, pot_mini_crosswords_G8_R3): committed answer BEFORE vs AFTER the test-time updates (same sampling seed for both). 5/5 instances changed.
+
+================================================================================
+instance cw_0  rounds=3  solved_any=False
+BEFORE (reward 0.02, gold {'letter': 0.12, 'word': 0.0, 'game': 0.0}):
+h1. An agendum; something to be done: ITEM
+h2. An engine: ENGINE
+h3. Pretentious; flowery: DECOR
+h4. A salon; a hall: HALLA
+h5. To mock; to sneer: SNORT
+v1. To heap: HEAPS
+v2. An Indian antelope: DEER
+v3. To intend; to plan; to devise; a nettle; to guess: INTEND
+v4. A nozzle: NOZZLE
+v5. Desiccator; more dry: DRYER
+
+Output:
+I T E M  
+E N G I N E  
+D E C O R  
+H A L L A  
+S N O R T  
+H E A P S  
+D E E R  
+I N T E N D  
+N O Z Z L E  
+D R Y E R
+AFTER  (reward 0.35, gold {'letter': 0.52, 'word': 0.1, 'game': 0.0}):
+h1. An agendum; something to be done: AGEND
+h2. An engine: ENGIN
+h3. Pretentious; flowery: FANCY
+h4. A salon; a hall: SALON
+h5. To mock; to sneer: SNEER
+v1. To heap: HEAPS
+v2. An Indian antelope: CHIRI
+v3. To intend; to plan; to devise; a nettle; to guess: INTEND
+v4. A nozzle: NOZZLE
+v5. Desiccator; more dry: DRYER
+
+Output:
+A G E N D
+E N G I N
+F A N C Y
+S A L O N
+S N E E R
+
+```text
+A G E N D
+E N G I N
+F A N C Y
+S A L O N
+S N E E R
+```
+  round 1: rewards=[0.04, 0.22, 0.28, 0.19, 0.04, 0.29, 0.17, 0.02] updated=True losses=[-0.0, -0.0057, -0.0061]
+  round 2: rewards=[0.17, 0.35, 0.19, 0.19, 0.04, 0.26, 0.1, 0.33] updated=True losses=[0.0002, 0.0016, -0.0025]
+  round 3: rewards=[0.33, 0.35, 0.31, 0.26, 0.26, 0.29, 0.19, 0.26] updated=True losses=[0.0004, 0.0001, -0.0012]
+================================================================================
+instance cw_10  rounds=3  solved_any=False
+BEFORE (reward 0.05, gold {'letter': 0.12, 'word': 0.0, 'game': 0.0}):
+h1. (yet more) dissonant jazz, with solo improvisations and complex rhythms: BOPPY  
+h2. An Indian mallow: CANNABIS  
+h3. A religious brother: MONK  
+h4. To take; to receive: TAKE  
+h5. Argal; crude tartar: TARTAR  
+
+v1. A comic actor or operatic clown: Jester  
+v2. A mistake: ERROR  
+v3. Existence; a creature: LIFE  
+v4. The ruby snapper fish: SNAPPY  
+v5. Apparel; an egg preparation used to clarify wine: PASTE  
+
+Output:
+B O P P Y  
+C A N N A B I S  
+M O N K  
+T A K E  
+T A R T A R
+AFTER  (reward 0.23, gold {'letter': 0.28, 'word': 0.0, 'game': 0.0}):
+h1. (yet more) dissonant jazz, with solo improvisations and complex rhythms: BESPO
+h2. An Indian mallow: CANNAB
+h3. A religious brother: PRIOR
+h4. To take; to receive: GRAB
+h5. Argal; crude tartar: TARTA
+
+v1. A comic actor or operatic clown: COMED
+v2. A mistake: ERROR
+v3. Existence; a creature: LIFE
+v4. The ruby snapper fish: SNAPP
+v5. Apparel; an egg preparation used to clarify wine: TARTA
+
+Output:
+B E S P O
+C A N N A B
+P R I O R
+G R A B
+T A R T A
+  round 1: rewards=[0.1, 0.09, 0.07, 0.21, 0.0, 0.19, 0.19, 0.0] updated=True losses=[-0.0, -0.0027, -0.0082]
+  round 2: rewards=[0.0, 0.05, 0.0, 0.0, 0.25, 0.1, 0.0, 0.0] updated=True losses=[0.0001, -0.0019, -0.0063]
+  round 3: rewards=[0.17, 0.0, 0.25, 0.05, 0.19, 0.22, 0.0, 0.05] updated=True losses=[0.0002, -0.0039, -0.0082]
+================================================================================
+instance cw_15  rounds=3  solved_any=False
+BEFORE (reward 0.14, gold {'letter': 0.4, 'word': 0.1, 'game': 0.0}):
+h1. The genus to which the dog and wolf belong: CANIS  
+h2. An Altaic language: TURKIC  
+h3. Ramie, an Asiatic plant yielding a rope fiber: RAMIE  
+h4. Face down; susceptible: FALLOUT  
+h5. An Indian antelope: GORILLA  
+v1. A contingent: CONTIN  
+v2. The Brazilian macaw; an Australian bird: ARARA  
+v3. A Greek province; a law; a coin: ADEIA  
+v4. An ancient British ethnic group: SAXON  
+v5. Gloss; luster: LUSTER
+
+Output:
+C A N I S  
+T U R K I  
+R A M I E  
+F A L L O  
+G O R I A
+AFTER  (reward 0.30, gold {'letter': 0.48, 'word': 0.1, 'game': 0.0}):
+h1. The genus to which the dog and wolf belong: CANIS  
+h2. An Altaic language: TURKIC  
+h3. Ramie, an Asiatic plant yielding a rope fiber: RAMIE  
+h4. Face down; susceptible: LIEVE  
+h5. An Indian antelope: SANTO  
+
+v1. A contingent: CONTE  
+v2. The Brazilian macaw; an Australian bird: ARARA  
+v3. A Greek province; a law; a coin: AGORA  
+v4. An ancient British ethnic group: BRITI  
+v5. Gloss; luster: LUSTRE  
+
+Output:
+C A N I S  
+T U R K I  
+R A M I E  
+L I E V E  
+S A N T O
+  round 1: rewards=[0.23, 0.19, 0.16, 0.04, 0.21, 0.3, 0.21, 0.21] updated=True losses=[0.0, -0.0033, -0.008]
+  round 2: rewards=[0.14, 0.23, 0.21, 0.21, 0.37, 0.26, 0.09, 0.21] updated=True losses=[0.0002, -0.0042, -0.008]
+  round 3: rewards=[0.26, 0.23, 0.21, 0.23, 0.35, 0.33, 0.3, 0.21] updated=True losses=[0.0004, -0.0024, -0.0048]
+================================================================================
+instance cw_20  rounds=3  solved_any=False
+BEFORE (reward 0.21, gold {'letter': 0.32, 'word': 0.0, 'game': 0.0}):
+h1. To choose: CHOSE
+h2. A spiral, usually three dimensional: TRIPOD
+h3. Notched or uneven, as if gnawed away (cognate with "erode"): ERODE
+h4. A drinker; a sedative: DROOP
+h5. A pound sterling: LIRA
+v1. A board game; a British river: BOCAR
+v2. A wading bird: HERON
+v3. To run away together to get married: ELITE
+v4. Cider; sicer: CIDER
+v5. To put into action: ACTS
+
+Output:
+C H O S E
+T R I P O D
+E R O D E
+D R O O P
+L I R A
+AFTER  (reward 0.29, gold {'letter': 0.32, 'word': 0.0, 'game': 0.0}):
+h1. To choose: CHOSE
+h2. A spiral, usually three dimensional: SPIRA
+h3. Notched or uneven, as if gnawed away (cognate with "erode"): ERODE
+h4. A drinker; a sedative: DROPS
+h5. A pound sterling: POUND
+v1. A board game; a British river: ROLLER
+v2. A wading bird: WOODL
+v3. To run away together to get married: RUNAW
+v4. Cider; sicer: CIDER
+v5. To put into action: ACTED
+
+Output:
+C H O S E
+S P I R A
+E R O D E
+D R O P S
+P O U N D
+  round 1: rewards=[0.22, 0.29, 0.22, 0.24, 0.21, 0.19, 0.2, 0.24] updated=True losses=[0.0, -0.0048, -0.0082]
+  round 2: rewards=[0.26, 0.22, 0.22, 0.29, 0.24, 0.26, 0.3, 0.29] updated=True losses=[0.0002, -0.0031, -0.0002]
+  round 3: rewards=[0.28, 0.24, 0.19, 0.33, 0.05, 0.21, 0.21, 0.3] updated=True losses=[0.0004, 0.0001, -0.002]
+================================================================================
+instance cw_5  rounds=3  solved_any=False
+BEFORE (reward 0.31, gold {'letter': 0.4, 'word': 0.2, 'game': 0.0}):
+h1. To dry up: DEHYD
+h2. To outdo; to bandy words: OUTDO
+h3. A Yoruba-speaking people: YORUB
+h4. A Passover meal: SEDER
+h5. Eternal, everlasting: ETERN
+
+v1. To ascend; to get up; to come up: ASCEND
+v2. To regain: REWIN
+v3. To elude: ELUDE
+v4. One who files: FILED
+v5. To crave: CRAVE
+
+Output:
+D E H Y D
+O U T D O
+Y O R U B
+S E D E R
+E T E R N
+AFTER  (reward 0.31, gold {'letter': 0.4, 'word': 0.2, 'game': 0.0}):
+h1. To dry up: DEHYD
+h2. To outdo; to bandy words: OUTDO
+h3. A Yoruba-speaking people: YORUB
+h4. A Passover meal: SEDER
+h5. Eternal, everlasting: ETERN
+
+v1. To ascend; to get up; to come up: ASCEND
+v2. To regain: REWIN
+v3. To elude: ELIDE
+v4. One who files: FILED
+v5. To crave: CRAVE
+
+Output:
+D E H Y D
+O U T D O
+Y O R U B
+S E D E R
+E T E R N
+  round 1: rewards=[0.31, 0.14, 0.23, 0.26, 0.22, 0.35, 0.37, 0.33] updated=True losses=[0.0, -0.0053, -0.0106]
+  round 2: rewards=[0.21, 0.31, 0.31, 0.31, 0.24, 0.31, 0.31, 0.31] updated=True losses=[0.0001, -0.0026, -0.0032]
+  round 3: rewards=[0.31, 0.31, 0.31, 0.0, 0.31, 0.35, 0.33, 0.31] updated=True losses=[0.0002, -0.0003, -0.0002]

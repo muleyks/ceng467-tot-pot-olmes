@@ -1,0 +1,265 @@
+Q15 DFS trace - olmo2-1b - game 35  (gold grid shown for analysis only)
+GOLD:
+C O U L D
+R U N E R
+E S S A Y
+S I E V E
+T A W E R
+clues: ['Is able', 'A bard', 'A theme; an attempt', 'To sift', 'A leather dresser; someone who shoots a marble', 'A top; a heraldic device', 'True being', 'To undo the sewing of', 'To depart; permission', 'Desiccator; more dry']
+visited states=85 stats={'backtracks': 56, 'pruned': 54, 'conflict_skips': 199, 'limit_hit': False} output node=11 scores={'letter': 0.28, 'word': 0.1, 'game': 0.0} oracle node=12 oracle word=0.2
+
+   candidates(top): [['v1. crest', 1.5], ['v4. grant', 1.0], ['h4. sieve', 0.5], ['v5. dryer', 0.5], ['h2. berry', 0.5], ['h3. theme', 0.4], ['h2. stars', 0.2], ['h2. cabot', 0.2]]
+  #1 v1. crest  filled=1 [gold-consistent] expand
+     board=C____R____E____S____T____  eval: v1:CREST->maybe
+     candidates(top): [['h1. apple', 1.2], ['h5. toter', 1.0], ['h5. drier', 0.5], ['h4. slate', 0.5], ['h3. theme', 0.5], ['h1. crest', 0.4], ['h3. peeve', 0.2], ['h2. erise', 0.2]]
+    #2 h5. toter  filled=2 [inconsistent with gold] expand
+       board=C____R____E____S____TOTER  eval: h5:TOTER->sure, v1:CREST->maybe
+       candidates(top): [['h1. crest', 1.0], ['h3. toter', 1.0], ['h4. erior', 1.0], ['v3. toter', 1.0], ['h1. apple', 0.7], ['v2. being', 0.5], ['h4. leave', 0.5], ['v4. leave', 0.4]]
+      #3 h1. crest  filled=3 [inconsistent with gold] expand
+         board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+         candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+        #4 v1. crest  filled=3 [inconsistent with gold] expand
+           board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+           candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+          #5 v1. crest  filled=3 [inconsistent with gold] expand
+             board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+             candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+            #6 v1. crest  filled=3 [inconsistent with gold] expand
+               board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+               candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+              #7 v1. crest  filled=3 [inconsistent with gold] expand
+                 board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+                 candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+                #8 v1. crest  filled=3 [inconsistent with gold] expand
+                   board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+                   candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+                  #9 v1. crest  filled=3 [inconsistent with gold] expand
+                     board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+                     candidates(top): [['h1. apple', 1.6], ['v1. crest', 1.0], ['h3. eagle', 0.5], ['v4. cress', 0.2], ['h4. sieve', 0.2], ['h5. tryst', 0.2], ['v4. tease', 0.2], ['h2. amble', 0.2]]
+                    #10 v1. crest  filled=3 [inconsistent with gold] expand
+                       board=CRESTR____E____S____TOTER  eval: h1:CREST->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R___O->sure, v3:E___T->sure, v4:S___E->maybe, v5:T___R->sure
+                    << backtrack: trying next candidate at #9
+                    #11 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+                       board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+                    << backtrack: trying next candidate at #9
+                    #12 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+                       board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+                  << backtrack: trying next candidate at #8
+                  #13 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+                     board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+                  << backtrack: trying next candidate at #8
+                  #14 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+                     board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+                << backtrack: trying next candidate at #7
+                #15 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+                   board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+                << backtrack: trying next candidate at #7
+                #16 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+                   board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+              << backtrack: trying next candidate at #6
+              #17 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+                 board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+              << backtrack: trying next candidate at #6
+              #18 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+                 board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+            << backtrack: trying next candidate at #5
+            #19 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+               board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+            << backtrack: trying next candidate at #5
+            #20 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+               board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+          << backtrack: trying next candidate at #4
+          #21 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+             board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+          << backtrack: trying next candidate at #4
+          #22 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+             board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+        << backtrack: trying next candidate at #3
+        #23 h3. eagle  filled=4 [inconsistent with gold] PRUNED
+           board=CRESTR____EAGLES____TOTER  eval: h1:CREST->sure, h3:EAGLE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R_A_O->None, v3:E_G_T->impossible, v4:S_L_E->impossible, v5:T_E_R->maybe
+        << backtrack: trying next candidate at #3
+        #24 h4. sieve  filled=4 [inconsistent with gold] PRUNED
+           board=CRESTR____E____SIEVETOTER  eval: h1:CREST->sure, h4:SIEVE->sure, h5:TOTER->sure, v1:CREST->maybe, v2:R__IO->impossible, v3:E__ET->impossible, v4:S__VE->sure, v5:T__ER->sure
+      << backtrack: trying next candidate at #2
+      #25 v4. leave  filled=3 [inconsistent with gold] PRUNED
+         board=C__L_R__E_E__A_S__V_TOTER  eval: h1:C__L_->impossible, h2:R__E_->sure, h3:E__A_->maybe, h4:S__V_->sure, h5:TOTER->sure, v1:CREST->maybe, v4:LEAVE->sure
+      << backtrack: trying next candidate at #2
+      #26 h2. renoe  filled=3 [inconsistent with gold] PRUNED
+         board=C____RENOEE____S____TOTER  eval: h2:RENOE->impossible, h5:TOTER->sure, v1:CREST->maybe, v2:_E__O->sure, v3:_N__T->impossible, v4:_O__E->sure, v5:_E__R->sure
+    << backtrack: trying next candidate at #1
+    #27 h4. slate  filled=2 [inconsistent with gold] expand
+       board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+       candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+      #28 h1. crest  filled=3 [inconsistent with gold] PRUNED
+         board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+      << backtrack: trying next candidate at #27
+      #29 v1. crest  filled=2 [inconsistent with gold] expand
+         board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+         candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+        #30 h1. crest  filled=3 [inconsistent with gold] PRUNED
+           board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+        << backtrack: trying next candidate at #29
+        #31 v1. crest  filled=2 [inconsistent with gold] expand
+           board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+           candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+          #32 h1. crest  filled=3 [inconsistent with gold] PRUNED
+             board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+          << backtrack: trying next candidate at #31
+          #33 v1. crest  filled=2 [inconsistent with gold] expand
+             board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+             candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+            #34 h1. crest  filled=3 [inconsistent with gold] PRUNED
+               board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+            << backtrack: trying next candidate at #33
+            #35 v1. crest  filled=2 [inconsistent with gold] expand
+               board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+               candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+              #36 h1. crest  filled=3 [inconsistent with gold] PRUNED
+                 board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+              << backtrack: trying next candidate at #35
+              #37 v1. crest  filled=2 [inconsistent with gold] expand
+                 board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+                 candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+                #38 h1. crest  filled=3 [inconsistent with gold] PRUNED
+                   board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+                << backtrack: trying next candidate at #37
+                #39 v1. crest  filled=2 [inconsistent with gold] expand
+                   board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+                   candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+                  #40 h1. crest  filled=3 [inconsistent with gold] PRUNED
+                     board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+                  << backtrack: trying next candidate at #39
+                  #41 v1. crest  filled=2 [inconsistent with gold] expand
+                     board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+                     candidates(top): [['h1. crest', 2.2], ['v4. leave', 1.5], ['h3. theme', 1.0], ['v1. crest', 1.0], ['v3. avoid', 1.0], ['h5. drier', 0.5], ['v2. alive', 0.5], ['h2. siren', 0.5]]
+                    #42 h1. crest  filled=3 [inconsistent with gold] PRUNED
+                       board=CRESTR____E____SLATET____  eval: h1:CREST->sure, h4:SLATE->sure, v1:CREST->maybe, v2:R__L_->sure, v3:E__A_->impossible, v4:S__T_->sure, v5:T__E_->impossible
+                    << backtrack: trying next candidate at #41
+                    #43 v1. crest  filled=2 [inconsistent with gold] expand
+                       board=C____R____E____SLATET____  eval: h4:SLATE->sure, v1:CREST->maybe
+                    << backtrack: trying next candidate at #41
+                    #44 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+                       board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+                  << backtrack: trying next candidate at #39
+                  #45 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+                     board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+                << backtrack: trying next candidate at #37
+                #46 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+                   board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+              << backtrack: trying next candidate at #35
+              #47 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+                 board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+            << backtrack: trying next candidate at #33
+            #48 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+               board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+          << backtrack: trying next candidate at #31
+          #49 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+             board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+        << backtrack: trying next candidate at #29
+        #50 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+           board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+      << backtrack: trying next candidate at #27
+      #51 h2. rhyme  filled=3 [inconsistent with gold] PRUNED
+         board=C____RHYMEE____SLATET____  eval: h2:RHYME->sure, h4:SLATE->sure, v1:CREST->maybe, v2:_H_L_->sure, v3:_Y_A_->impossible, v4:_M_T_->maybe, v5:_E_E_->impossible
+    << backtrack: trying next candidate at #1
+    #52 h1. crest  filled=2 [inconsistent with gold] expand
+       board=CRESTR____E____S____T____  eval: h1:CREST->sure, v1:CREST->maybe
+       candidates(top): [['h1. apple', 1.3], ['h5. drier', 1.0], ['v4. swear', 0.5], ['h4. leave', 0.3], ['v4. leave', 0.2], ['h4. scout', 0.2], ['h2. cabal', 0.2], ['h5. cleat', 0.2]]
+      #53 v4. swear  filled=3 [inconsistent with gold] PRUNED
+         board=CRESTR__W_E__E_S__A_T__R_  eval: h1:CREST->sure, h2:R__W_->maybe, h3:E__E_->impossible, h4:S__A_->sure, h5:T__R_->sure, v1:CREST->maybe, v4:SWEAR->sure
+      << backtrack: trying next candidate at #52
+      #54 h4. scout  filled=3 [inconsistent with gold] PRUNED
+         board=CRESTR____E____SCOUTT____  eval: h1:CREST->sure, h4:SCOUT->sure, v1:CREST->maybe, v2:R__C_->sure, v3:E__O_->impossible, v4:S__U_->sure, v5:T__T_->sure
+  << backtrack: trying next candidate at #0
+  #55 v4. grant  filled=1 [inconsistent with gold] PRUNED
+     board=___G____R____A____N____T_  eval: v4:GRANT->impossible
+  << backtrack: trying next candidate at #0
+  #56 h4. sieve  filled=1 [gold-consistent] expand
+     board=_______________SIEVE_____  eval: h4:SIEVE->sure
+     candidates(top): [['v4. stave', 1.0], ['v1. sieve', 1.0], ['v2. being', 1.0], ['h3. teach', 0.2], ['h1. happy', 0.2], ['h1. apple', 0.2], ['v1. score', 0.2], ['h3. theme', 0.1]]
+    #57 v4. stave  filled=2 [inconsistent with gold] expand
+       board=___S____T____A_SIEVE___E_  eval: h4:SIEVE->sure, v4:STAVE->sure
+       candidates(top): [['v1. punch', 1.0], ['v4. leave', 1.0], ['h3. paint', 0.2], ['h5. drier', 0.2], ['v3. baste', 0.2], ['v3. unsew', 0.2], ['v5. crisp', 0.1], ['h1. sorry', 0.1]]
+      #58 h5. drier  filled=3 [inconsistent with gold] PRUNED
+         board=___S____T____A_SIEVEDRIER  eval: h4:SIEVE->sure, h5:DRIER->sure, v1:___SD->sure, v2:___IR->impossible, v3:___EI->impossible, v4:STAVE->sure, v5:___ER->sure
+      << backtrack: trying next candidate at #57
+      #59 v3. unsew  filled=3 [inconsistent with gold] PRUNED
+         board=__US___NT___SA_SIEVE__WE_  eval: h1:__US_->sure, h2:__NT_->impossible, h3:__SA_->sure, h4:SIEVE->sure, h5:__WE_->sure, v3:UNSEW->impossible, v4:STAVE->sure
+    << backtrack: trying next candidate at #56
+    #60 h3. teach  filled=2 [inconsistent with gold] expand
+       board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+       candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+      #61 h4. sieve  filled=2 [inconsistent with gold] expand
+         board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+         candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+        #62 h4. sieve  filled=2 [inconsistent with gold] expand
+           board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+           candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+          #63 h4. sieve  filled=2 [inconsistent with gold] expand
+             board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+             candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+            #64 h4. sieve  filled=2 [inconsistent with gold] expand
+               board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+               candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+              #65 h4. sieve  filled=2 [inconsistent with gold] expand
+                 board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+                 candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+                #66 h4. sieve  filled=2 [inconsistent with gold] expand
+                   board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+                   candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+                  #67 h4. sieve  filled=2 [inconsistent with gold] expand
+                     board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+                     candidates(top): [['v4. leave', 2.9], ['h4. sieve', 1.4], ['v1. eagle', 1.0], ['v1. tsiev', 1.0], ['h1. hairy', 1.0], ['v5. drier', 1.0], ['h1. apple', 0.4], ['h1. happy', 0.4]]
+                    #68 h4. sieve  filled=2 [inconsistent with gold] expand
+                       board=__________TEACHSIEVE_____  eval: h3:TEACH->sure, h4:SIEVE->sure, v1:__TS_->sure, v2:__EI_->maybe, v3:__AE_->sure, v4:__CV_->sure, v5:__HE_->sure
+                    << backtrack: trying next candidate at #67
+                    #69 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+                       board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+                    << backtrack: trying next candidate at #67
+                    #70 h1. apple  filled=3 [inconsistent with gold] PRUNED
+                       board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+                  << backtrack: trying next candidate at #66
+                  #71 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+                     board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+                  << backtrack: trying next candidate at #66
+                  #72 h1. apple  filled=3 [inconsistent with gold] PRUNED
+                     board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+                << backtrack: trying next candidate at #65
+                #73 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+                   board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+                << backtrack: trying next candidate at #65
+                #74 h1. apple  filled=3 [inconsistent with gold] PRUNED
+                   board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+              << backtrack: trying next candidate at #64
+              #75 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+                 board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+              << backtrack: trying next candidate at #64
+              #76 h1. apple  filled=3 [inconsistent with gold] PRUNED
+                 board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+            << backtrack: trying next candidate at #63
+            #77 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+               board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+            << backtrack: trying next candidate at #63
+            #78 h1. apple  filled=3 [inconsistent with gold] PRUNED
+               board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+          << backtrack: trying next candidate at #62
+          #79 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+             board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+          << backtrack: trying next candidate at #62
+          #80 h1. apple  filled=3 [inconsistent with gold] PRUNED
+             board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+        << backtrack: trying next candidate at #61
+        #81 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+           board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+        << backtrack: trying next candidate at #61
+        #82 h1. apple  filled=3 [inconsistent with gold] PRUNED
+           board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+      << backtrack: trying next candidate at #60
+      #83 h1. hairy  filled=3 [inconsistent with gold] PRUNED
+         board=HAIRY_____TEACHSIEVE_____  eval: h1:HAIRY->maybe, h3:TEACH->sure, h4:SIEVE->sure, v1:H_TS_->sure, v2:A_EI_->sure, v3:I_AE_->impossible, v4:R_CV_->sure, v5:Y_HE_->impossible
+      << backtrack: trying next candidate at #60
+      #84 h1. apple  filled=3 [inconsistent with gold] PRUNED
+         board=APPLE_____TEACHSIEVE_____  eval: h1:APPLE->sure, h3:TEACH->sure, h4:SIEVE->sure, v1:A_TS_->sure, v2:P_EI_->impossible, v3:P_AE_->impossible, v4:L_CV_->impossible, v5:E_HE_->impossible
+    << backtrack: trying next candidate at #56
+    #85 h1. happy  filled=2 [inconsistent with gold] PRUNED
+       board=HAPPY__________SIEVE_____  eval: h1:HAPPY->maybe, h4:SIEVE->sure, v1:H__S_->sure, v2:A__I_->sure, v3:P__E_->impossible, v4:P__V_->impossible, v5:Y__E_->sure

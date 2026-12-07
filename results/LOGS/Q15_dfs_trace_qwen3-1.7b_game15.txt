@@ -1,0 +1,311 @@
+Q15 DFS trace - qwen3-1.7b - game 15  (gold grid shown for analysis only)
+GOLD:
+C A N I S
+O R O C H
+R A M E E
+P R O N E
+S A S I N
+clues: ['The genus to which the dog and wolf belong', 'An Altaic language', 'Ramie, an Asiatic plant yielding a rope fiber', 'Face down; susceptible', 'An Indian antelope', 'A contingent', 'The Brazilian macaw; an Australian bird', 'A Greek province; a law; a coin', 'An ancient British ethnic group', 'Gloss; luster']
+visited states=100 stats={'backtracks': 62, 'pruned': 50, 'conflict_skips': 166, 'limit_hit': True} output node=15 scores={'letter': 0.36, 'word': 0.2, 'game': 0.0} oracle node=11 oracle word=0.2
+
+   candidates(top): [['h1. canis', 8.0], ['v5. gloss', 7.0], ['v2. arara', 5.4], ['h5. eland', 2.0], ['v1. troop', 1.2], ['h3. agave', 1.0], ['h3. ramie', 1.0], ['h5. chink', 0.6]]
+  #1 h1. canis  filled=1 [gold-consistent] expand
+     board=CANIS____________________  eval: h1:CANIS->sure
+     candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+    #2 h1. canis  filled=1 [gold-consistent] expand
+       board=CANIS____________________  eval: h1:CANIS->sure
+       candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+      #3 h1. canis  filled=1 [gold-consistent] expand
+         board=CANIS____________________  eval: h1:CANIS->sure
+         candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+        #4 h1. canis  filled=1 [gold-consistent] expand
+           board=CANIS____________________  eval: h1:CANIS->sure
+           candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+          #5 h1. canis  filled=1 [gold-consistent] expand
+             board=CANIS____________________  eval: h1:CANIS->sure
+             candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+            #6 h1. canis  filled=1 [gold-consistent] expand
+               board=CANIS____________________  eval: h1:CANIS->sure
+               candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+              #7 h1. canis  filled=1 [gold-consistent] expand
+                 board=CANIS____________________  eval: h1:CANIS->sure
+                 candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+                #8 h1. canis  filled=1 [gold-consistent] expand
+                   board=CANIS____________________  eval: h1:CANIS->sure
+                   candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+                  #9 h1. canis  filled=1 [gold-consistent] expand
+                     board=CANIS____________________  eval: h1:CANIS->sure
+                     candidates(top): [['h1. canis', 8.0], ['v2. arara', 2.8], ['v5. gloss', 2.4], ['v5. shine', 1.2], ['h3. ramie', 1.0], ['v1. crest', 1.0], ['h5. chink', 0.6], ['v4. ielts', 0.4]]
+                    #10 h1. canis  filled=1 [gold-consistent] expand
+                       board=CANIS____________________  eval: h1:CANIS->sure
+                    << backtrack: trying next candidate at #9
+                    #11 v2. arara  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #9
+                    #12 v5. shine  filled=2 [inconsistent with gold] expand
+                       board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #8
+                  #13 v2. arara  filled=2 [gold-consistent] expand
+                     board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                    #14 h1. canis  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #13
+                    #15 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                       board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #13
+                    #16 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                  << backtrack: trying next candidate at #8
+                  #17 v5. shine  filled=2 [inconsistent with gold] expand
+                     board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                    #18 h1. canis  filled=2 [inconsistent with gold] expand
+                       board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #17
+                    #19 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #17
+                    #20 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                << backtrack: trying next candidate at #7
+                #21 v2. arara  filled=2 [gold-consistent] expand
+                   board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                  #22 h1. canis  filled=2 [gold-consistent] expand
+                     board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                    #23 h1. canis  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #22
+                    #24 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                       board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #22
+                    #25 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                  << backtrack: trying next candidate at #21
+                  #26 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                     board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                  << backtrack: trying next candidate at #21
+                  #27 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                << backtrack: trying next candidate at #7
+                #28 v5. shine  filled=2 [inconsistent with gold] expand
+                   board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                  #29 h1. canis  filled=2 [inconsistent with gold] expand
+                     board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                    #30 h1. canis  filled=2 [inconsistent with gold] expand
+                       board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #29
+                    #31 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #29
+                    #32 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #28
+                  #33 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #28
+                  #34 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+              << backtrack: trying next candidate at #6
+              #35 v2. arara  filled=2 [gold-consistent] expand
+                 board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                #36 h1. canis  filled=2 [gold-consistent] expand
+                   board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                  #37 h1. canis  filled=2 [gold-consistent] expand
+                     board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                    #38 h1. canis  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #37
+                    #39 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                       board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #37
+                    #40 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                  << backtrack: trying next candidate at #36
+                  #41 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                     board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                  << backtrack: trying next candidate at #36
+                  #42 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                << backtrack: trying next candidate at #35
+                #43 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                   board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                << backtrack: trying next candidate at #35
+                #44 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+              << backtrack: trying next candidate at #6
+              #45 v5. shine  filled=2 [inconsistent with gold] expand
+                 board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                #46 h1. canis  filled=2 [inconsistent with gold] expand
+                   board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                  #47 h1. canis  filled=2 [inconsistent with gold] expand
+                     board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                    #48 h1. canis  filled=2 [inconsistent with gold] expand
+                       board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #47
+                    #49 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #47
+                    #50 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #46
+                  #51 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #46
+                  #52 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                << backtrack: trying next candidate at #45
+                #53 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                << backtrack: trying next candidate at #45
+                #54 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+            << backtrack: trying next candidate at #5
+            #55 v2. arara  filled=2 [gold-consistent] expand
+               board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+               candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+              #56 h1. canis  filled=2 [gold-consistent] expand
+                 board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                #57 h1. canis  filled=2 [gold-consistent] expand
+                   board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                  #58 h1. canis  filled=2 [gold-consistent] expand
+                     board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                    #59 h1. canis  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #58
+                    #60 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                       board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #58
+                    #61 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                  << backtrack: trying next candidate at #57
+                  #62 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                     board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                  << backtrack: trying next candidate at #57
+                  #63 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                << backtrack: trying next candidate at #56
+                #64 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                   board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                << backtrack: trying next candidate at #56
+                #65 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+              << backtrack: trying next candidate at #55
+              #66 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                 board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+              << backtrack: trying next candidate at #55
+              #67 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                 board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+            << backtrack: trying next candidate at #5
+            #68 v5. shine  filled=2 [inconsistent with gold] expand
+               board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+               candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+              #69 h1. canis  filled=2 [inconsistent with gold] expand
+                 board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                #70 h1. canis  filled=2 [inconsistent with gold] expand
+                   board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                  #71 h1. canis  filled=2 [inconsistent with gold] expand
+                     board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                    #72 h1. canis  filled=2 [inconsistent with gold] expand
+                       board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #71
+                    #73 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                    << backtrack: trying next candidate at #71
+                    #74 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #70
+                  #75 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                  << backtrack: trying next candidate at #70
+                  #76 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+                << backtrack: trying next candidate at #69
+                #77 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+                << backtrack: trying next candidate at #69
+                #78 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+              << backtrack: trying next candidate at #68
+              #79 v3. nerei  filled=3 [inconsistent with gold] PRUNED
+                 board=CANIS__E_H__R_I__E_N__I_E  eval: h1:CANIS->sure, h2:__E_H->impossible, h3:__R_I->impossible, h4:__E_N->impossible, h5:__I_E->impossible, v3:NEREI->sure, v5:SHINE->sure
+              << backtrack: trying next candidate at #68
+              #80 v2. arara  filled=3 [inconsistent with gold] PRUNED
+                 board=CANIS_R__H_A__I_R__N_A__E  eval: h1:CANIS->sure, h2:_R__H->impossible, h3:_A__I->impossible, h4:_R__N->impossible, h5:_A__E->impossible, v2:ARARA->sure, v5:SHINE->sure
+          << backtrack: trying next candidate at #4
+          #81 v2. arara  filled=2 [gold-consistent] expand
+             board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+             candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+            #82 h1. canis  filled=2 [gold-consistent] expand
+               board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+               candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+              #83 h1. canis  filled=2 [gold-consistent] expand
+                 board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                #84 h1. canis  filled=2 [gold-consistent] expand
+                   board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                  #85 h1. canis  filled=2 [gold-consistent] expand
+                     board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                     candidates(top): [['h1. canis', 8.0], ['h2. rheum', 4.2], ['h5. chink', 2.0], ['v1. crowd', 2.0], ['h4. raven', 1.4], ['h4. risky', 1.4], ['h3. raven', 1.2], ['v4. iceni', 1.2]]
+                    #86 h1. canis  filled=2 [gold-consistent] expand
+                       board=CANIS_R____A____R____A___  eval: h1:CANIS->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #85
+                    #87 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                       board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                    << backtrack: trying next candidate at #85
+                    #88 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                       board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                  << backtrack: trying next candidate at #84
+                  #89 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                     board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                  << backtrack: trying next candidate at #84
+                  #90 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                     board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+                << backtrack: trying next candidate at #83
+                #91 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                   board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+                << backtrack: trying next candidate at #83
+                #92 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                   board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+              << backtrack: trying next candidate at #82
+              #93 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+                 board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+              << backtrack: trying next candidate at #82
+              #94 h3. raven  filled=3 [inconsistent with gold] PRUNED
+                 board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+            << backtrack: trying next candidate at #81
+            #95 v1. crowd  filled=3 [inconsistent with gold] PRUNED
+               board=CANISRR___OA___WR___DA___  eval: h1:CANIS->sure, h2:RR___->impossible, h3:OA___->sure, h4:WR___->sure, h5:DA___->impossible, v1:CROWD->sure, v2:ARARA->sure
+            << backtrack: trying next candidate at #81
+            #96 h3. raven  filled=3 [inconsistent with gold] PRUNED
+               board=CANIS_R___RAVEN_R____A___  eval: h1:CANIS->sure, h3:RAVEN->sure, v1:C_R__->impossible, v2:ARARA->sure, v3:N_V__->impossible, v4:I_E__->impossible, v5:S_N__->impossible
+          << backtrack: trying next candidate at #4
+          #97 v5. shine  filled=2 [inconsistent with gold] expand
+             board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+             candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+            #98 h1. canis  filled=2 [inconsistent with gold] expand
+               board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+               candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+              #99 h1. canis  filled=2 [inconsistent with gold] expand
+                 board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                 candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
+                #100 h1. canis  filled=2 [inconsistent with gold] expand
+                   board=CANIS____H____I____N____E  eval: h1:CANIS->sure, v5:SHINE->sure
+                   candidates(top): [['h1. canis', 8.0], ['h2. hindi', 7.0], ['v1. troop', 2.2], ['h4. flank', 2.2], ['h5. chink', 1.6], ['v3. nerei', 1.2], ['v2. panda', 1.2], ['h4. inert', 1.0]]
