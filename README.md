@@ -1,6 +1,6 @@
 # Tree of Thoughts & Policy of Thoughts with small open LLMs (in OLMES)
 
-CENG467 (Fall 2026) Homework 1 — **Refia Müleyke Kılıç**
+CENG467 (Fall 2026) Homework 1 
 
 This project reproduces **Tree of Thoughts (ToT)** (Yao et al., 2023) and **Policy of Thoughts (PoT)** (Jiao et al., 2026) with two small open models, inside the [OLMES](https://github.com/allenai/olmes) evaluation framework. It compares them with IO, Chain-of-Thought (CoT) and CoT with Self-Consistency (CoT-SC) prompting on two puzzle benchmarks, at matched compute:
 - **Game of 24:** 100 test puzzles.
